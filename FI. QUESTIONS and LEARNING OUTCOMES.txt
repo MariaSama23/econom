@@ -1,0 +1,293 @@
+L1_QUESTIONS and LEARNING OUTCOMES
+1. What is the role of financial intermediaries in an economy? 2. What is special about banks? 3. How do lenders’ and borrowers’ requirements differ? How can financial intermediaries bridge the gap between them? 4. Explain Risk Measurement goals. 5. What are the differences between risk measurement and risk management? 6. What is the difference between market makers and brokers in the FOREX market?  7. What events led to the emergence of demand for derivatives? 8. Define:      1. Forwards     2. Futures     3. Options     4. Swaps 9. What are the major functions of derivative markets in an economy? 10. Why is speculation controversial? How does it differ from gambling? 11. Assume that you have an opportunity to visit a civilization in outer space. Its society is at roughly the same stage of development as U.S. society is now. Its economic system is virtually identical to that of the United States, but derivative trading is illegal. Compare and contrast this economy with the U.S. economy, emphasizing the differences due to the presence of derivative markets in the latter. 12. What are the differences among scalpers, day traders, and position traders? 13. What are daily price limits, and why are they used? 14. Explain the differences among the three means of terminating a futures contract: an offsetting trade, cash settlement, and delivery. How is a forward contract terminated? 15. Compare and contrast cash settlement with physical settlement. 16. What is hedging? 17. Explain the notion of a replicative portfolio. 18. Define arbitrage and the law of one price. 19. What factors would determine whether a particular strategy is a hedge or a speculative strategy? 20. Why was arbitrage possible in the oil futures market in the mid-2000s? Explain the sequence of operations to obtain arbitrage profits. 21. If interest rate parity is satisfied, there are no opportunities for covered interest arbitrage. What does this imply about the relationship between spot and forward exchange rates when the foreign currency money market investment offers a higher return than the domestic money market investment? 22. Describe the sequence of transactions required to do a covered interest arbitrage out of Japanese yen and into U.S. dollars. 23. Demonstrate currency forward pricing with an example. How to make arbitrage in the currency forward market? 24. What is a money market hedge? How is it constructed? 25. Suppose you are the French representative of a company selling soap in Canada. Describe your foreign exchange risk and how you might hedge it with a money market hedge. 26. Compare and contract forward hedge and money market hedge in the FOREX market.
+
+
+L2, 3_QUESTIONS and LEARNING OUTCOMES
+	•	Explain two negative effects of interest rate risk on a bank.
+	•	Why are some banks exposed to the risk of increasing interest rates, while others are exposed to decreasing interest rates?
+	•	How are the payment terms of an FRA different from those of interest rate SWAPS?
+	•	How to determine the equilibrium rate for a FRA contract.
+	•	How interest rate risk can be managed with a Forward Rate Agreement (FRA)?
+	•	Explain hedging against interest rate risk using FRA contracts. Start by explaining the bank's exposure.
+	•	How do you determine the value of an FRA contract?
+	•	Define an interest rate SWAP contract.
+	•	Explain how FRAs are like SWAPs and how they are different.
+	•	How interest rate risk can be managed with an interest rate swap?
+	•	Explain why an interest rate swap can be used if the counterparties have comparative advantages in borrowing at fixed and floating interest rates. Explaining the source of interest rate risk faced by the parties involved.
+	•	Why commercial banks were able to successfully compete with investment banks in the interest rate swap market that emerged in the late 1970s.
+	•	Explain clearly how interest rate SWAP was beneficial to both counterparties in the first domestic transaction between Sallie Mae and ITT Financial Corp.
+
+
+
+
+
+
+L4_QUESTIONS and LEARNING OUTCOMES
+
+Interest rate swaps and currency swaps
+1. Explain the similarities and differences between interest rate swaps and currency swaps. Use relevant examples and diagrams (e.g. payoffs) in order to provide full explanations of the mechanics of these	instruments.
+2. What is the logic behind pricing interest rate swaps? Provide a detailed example.
+3. How currency swaps help banks can use comparative advantage for borrowing in different currencies?
+
+Options. Binomial model. Risk-neutral probabilities approach
+4. Explain (with examples) the characteristics of option contracts, and briefly illustrate their payoff structures. Compare long and short positions for CALL and PUT options.
+5. Why do higher interest rates lead to higher call option prices?
+6. Highlight the role of the ‘absence of arbitrage’ arguments in derivatives pricing.
+7. Describe the three steps in applying the binomial model, with algebraic exposition for the option price.
+    - compute the option pay-offs in the two states of nature (high and low stock price)
+    - construct a replicative portfolio
+    - price the option as equal to the cost of the replicating portfolio
+    Provide a numerical example.
+8. Why are the probabilities of a stock price rising and falling not included in the binomial option pricing formula?
+9. Explain the limitations of the simple single-branch binomial process and highlight how this may be extended in practice by combining the notions of extremely small periods with multiperiod binomial tree. The resulting binomial model gives a much more realistic process for the underlying asset.
+10. Why the risk-neutral approach to option pricing is used to determine the market price for risk-averse investors?
+
+L5_QUESTIONS and LEARNING OUTCOMES
+
+1. Explain what we mean when we say that the binomial model is a discrete-time model and the Black-Scholes-Merton model is a continuous-time model.
+2. Explain the logic of combining the risk-neutral probabilities approach to option pricing with infinitely small periods of price change gives the Black-Scholes formula. 
+3. What is the most critical variable in the Black-Scholes-Merton model? Explain.
+4. Consider the right-hand side of the Black-Scholes-Merton formula as consisting of the sum of two terms. Explain what each of those terms represents.
+5. What is a delta-hedged position?
+6. Provide an algebraic representation of the principle of delta	hedging an underlying portfolio.
+7. Provide a	brief	numerical example of delta hedging.
+8. What factors contribute to the difficulty of making a delta hedge truly risk-free?
+9. Compare and contrast simple hedge with options and delta hedge.
+10. Why can one position in the spot market be delta-hedged with both call and put options?
+11. Describe the link between delta hedging and option pricing.	Particularly the sensitivity of the option contract’s value to changes in the underlying asset spot price, N(d1).
+12. What are	the values taken by delta for in-the-money, at-the-money, out-of-the-money call and put options?
+13. Explain each of the following concepts as they relate to call options.
+a) Delta
+b) Gamma
+c) Rho
+d) Vega
+e) Theta
+14. How to make a portfolio Gamma neutral?
+15. How to make a portfolio Vega neutral?
+16. How to make a portfolio Vega and Gamma neutral?
+17. Compare positive Gamma and negative Gamma positions.
+
+
+
+L7(L6)_QUESTIONS and LEARNING OUTCOMES
+
+OPTION MODELS OF CREDIT RISK
+	•	Why holding a debt resembles a long position in a risk-free debt combined with writing a put option on the value of the firm’s (borrower’s) assets? How this concept was applied in Merton's (1974) model? 
+	•	Explain the key insights of the model and practical implementation problem.
+	•	Explain the benefits and limitations of Merton’s model.
+	•	Explain the notion of equity holders’ positions being analogous to holding a call option on the value of the firm’s assets. How this concept was used in the KMV model? 
+	•	Why KMV model solve the practical implementation problem of the Merton model?
+
+	•	Prove that in the Merton model, the probability of default is N(-d2).
+	•	How Distance-to-Default in the KMV model is related to the probability of default in Merton’s model?
+	•	What steps are necessary to convert  N(-d2) in Merton’s model to EDF in the KMV model?
+	•	Explain the benefits and limitations of the KMV model.
+
+CREDIT DERIVATIVES
+1. What are credit events? 2. Why is the use of credit derivatives related to bank client relationships? 3. Explain (using pay-off diagrams where appropriate) the structures of the following credit derivatives:     - credit default swap     - total return swap (TRS)     - credit spread call option     - credit forward 4. Discuss motivations for using credit derivatives:     - trading     - hedging     - customizing credit risk
+ 5. How CDS index products are structured? 6. Explain CDS pricing. 7. Why is hedging and diversification of credit risks impossible or impractical without credit derivatives? 8. What are the benefits of protection sellers in the CDS market? 9. Why the CDS market can improve economic stability? 10. Why might CDS reduce overall credit quality?
+
+
+L8_QUESTIONS and LEARNING OUTCOMES
+
+CREDIT RATINGS
+	•	Define a credit rating.
+	•	Why are ratings so common as a method of assessing credit risk?
+	•	Explain the difference between issuer ratings and issue ratings. Which type is usually used by rating agencies and which by banks?
+	•	Explain “through the cycle” and “point in time” approaches to credit rating assignment. Which one is used by banks?
+	•	Why is it more expensive to assign an external rating than to assign an internal rating?
+	•	Explain the main features of internal and external ratings:    
+             • scope (entities covered)              • types of rating              • information employed in assigning ratings to companies              • users of ratings
+	•	List the three main categories of internal ratings identified by the Models Task Force of the Basel Committee on Banking Supervision.
+
+
+CREDIT RISK MODELS
+1. How does CreditMetrics measure credit risk? 2. Why forward zero curves are used in the bond value calculation?  3. Compare and contrast CreditMetrics with other credit risk models. 4. Define:     - Default risk     - Exposure risk     - Recovery risk     - Migration risk 5. Explain the difference between ultimate recovery and market recovery rates. Which one is used for default payment calculation in CDS contracts? 6. Explain at least three determinants of recovery rates. 7. Discuss the motivation for using credit risk models, distinguishing between rating and scoring models. 8. Contrast differences in methodologies and the final product of ratings and credit risk models. 9. Compare different credit scoring models:     - linear probability     - logit     - discriminant analysis models 10. Consider    the coefficients of Altman's Z score. Can you tell by the size of the coefficients which ratio appears most important in assessing creditworthiness of a loan applicant? Explain. 11. Explain type I and type II errors of a credit scoring model. Compare the cost of type I and type II errors for a bank.
+
+L9_QUESTIONS and LEARNING OUTCOMES
+
+Financial Intermediation 
+	•	Why is it not easy to explain the existence of indirect finance in the economy?
+	•	Briefly comment on the main activities of financial institutions in their provision of brokerage function or qualitative asset transformation function (QAT) to insure a steady flow of funds from surplus to deficit units.
+Liquidity insurance
+	•	Explain the problem of idiosyncratic 'liquidity shocks' and illiquid investment projects.
+	•	Why is it not possible to solve the problem with an insurance contract or corporate securities?
+	•	Explain how banks can offer highly liquid deposits while investing in illiquid corporate liabilities. The value of this service permits a fee to be earned by the bank. Highlight the role of portfolio theory.
+	•	You must provide a detailed description of the Diamond and Dybvig (1983) model. This should include a comparison of:
+	•	the autarky case
+	•	no bank but trading in financial assets between individuals
+	•	risk sharing agreements (and why it is not possible in practice)
+	•	the case with banks.
+	•	Give a clear definition of a ‘bank run’. What can be the reason for a ‘bank run’?
+	•	Why a ‘bank run’ is considered as one possible equilibrium outcome of the Diamond and Dybvig (1983) liquidity insurance theory?
+
+
+L10_QUESTIONS and LEARNING OUTCOMES
+
+Information asymmetry
+	•	Explain the negative outcomes of information asymmetry.
+	•	Why can lenders in the financial market not solve these problems by imposing restrictions (restrictive covenants) on borrowers’ actions or by requiring collateral and then monitoring the borrowers' activities?
+	•	Explain the concept of 'delegated monitoring' in Diamond (1984, 1996) model and incentives for banks to monitor loans. What are the three elements of monitoring?
+	•	How do financial intermediaries avoid the free-rider problem?
+	•	Comment on the benefits and costs of collecting information. Explain the condition under which delegated monitoring is preferable in Diamond (1984, 1996) model, highlight the role of diversification (it explains why there is a benefit from delegating monitoring to an intermediary).
+	•	                            K+D ≤ min(S,mK)
+	•	Use a portfolio of two loans to demonstrate the model result.
+	•	Explain the comparative advantages of banks in information production.
+
+
+L11_QUESTIONS and LEARNING OUTCOMES
+
+Information sharing coalitions (Leland and Pyle, 1977)
+	•	Describe the two problems of a firm which resells credit risk information to investors.
+	•	How adverse selection problem in the model can be solved with self-financing (’signalling’ project quality)?
+	•	Why can 'coalition of borrowers' do better than individual borrowers if self-financing with external funds is used but members of the ‘coalition’ share the proceeds from investments equally among them.
+	•	Explain economies in scale effect on the risk level and utility.
+Long-term credit relationships (a mechanism for commitment)
+	•	Mayer (1990) suggests that if banks have a close relationship with their borrowers then this relationship may provide an alternative means of commitment. Explain the argument from information asymmetry point of view.
+	•	Explain the difference between Bank-Based and Market-Based financial systems.
+Transaction costs
+	•	Explain the four types of transaction costs (search, verification, monitoring and enforcement).
+	•	Represent the algebraic analysis of the condition for preference of intermediation and explain the graphical illustration.
+	•	Why can banks reduce transaction costs?
+	•	Why is the TC theory an incomplete explanation of why financial intermediation occurs?
+
+
+L12_QUESTIONS and LEARNING OUTCOMES
+
+	•	Explain interest rate risk and liquidity risk faced by banks.
+	•	Why are these risks an inevitable outcome of banking operations?
+	•	Explain interest rate risk and liquidity risk present in the S&L crisis.
+	•	Define ALM and its aims. Explain the core principles of ALM (identification of risks, target variables, objectives).
+	•	You should focus on the issues of liquidity risk and interest-rate risk in bank balance sheets.
+	•	Highlight the relevance of net-interest margin and net-interest income as target variables.
+	•	ALM involves the continual monitoring of the existing position of a bank, evaluating how this differs from the desired position, and undertaking transactions (including hedging) to move the bank towards the desired position.
+	•	The objective is to enhance profitability, while controlling and limiting different risks, as well as complying with the constraints of banking supervision.
+	•	Therefore, a bank must assess the risks and benefits of all assets and liabilities in the light of the contribution they make to the earnings and to the risks of its total portfolio. Banks have to continually adjust assets and liabilities, both by varying the terms they offer for business with clients and by regular trading in financial markets.
+	•	Explain GAP analysis (liquidity, interest rate, and duration GAPs). Under the interest rate gap analysis, it is important to discuss the identification of rate-sensitive assets and liabilities.
+	•	Provide numerical examples, especially for gap analysis.
+	•	Highlight the limitations of interest rate gap analysis.
+	•	Highlight the limitations of duration gap analysis.
+	•	Explain how banks may manage interest rate risk by using gap analysis and interest rate swaps.
+
+
+
+L13_QUESTIONS and LEARNING OUTCOMES
+
+	•	What happens if a bank has insufficient liquidity?
+	•	Distinguish between liquidity risk and insolvency risk.
+	•	Why do banks have to choose between the level of liquidity risk and return?
+	•	Highlight the limitations of liquidity. Sources of liquidity and maturity mismatching should be addressed.
+	•	Define core deposits and volatile liabilities.
+	•	Highlight some case(s) of failure in liquidity risk management during the credit crunch (explain the Northern Rock case).
+	•	How to use liquidity GAP for management of liquidity risk.
+	•	Explain HSBS’s principles of bank liquidity risk management.
+	•	Case study: Structured Investment Vehicles (SIV) and the banking liquidity crisis.
+
+
+
+Topic 5_QUESTIONS and LEARNING OUTCOMES
+
+Value-at-risk
+	•	What is meant by market risk? Why is the measurement of market risk important to the manager of a financial institution? ***
+	•	Why is market risk related to both volatility and liquidity?
+	•	Provide a graphical explanation of the Value-at-Risk concept. ***
+	•	Discuss the importance of the two user-defined parameters (α, T) for a VAR estimation. Emphasize how perceptions of risk are affected by these parameters (some simple examples would be beneficial). Your critique of the method should include attention to accuracy, in the context that the quantile of interest is composed of the most extreme events. What other problems are inherent to the VAR estimations? ***
+	•	How to link a credit rating level to confidence interval of Value-at-Risk?
+	•	Why is leptokurtos is a problem when Risk Metrics (the variance/covariance approach) is used? ***
+	•	Explain time aggregation formula for VAR.
+	•	Explain the reasons for using EWMA (exponentially weighted moving average) in Risk Metrics.
+	•	How to obtain Risk Metrics VAR for financial instruments with non-linearly payoffs? Provide an example. ***
+	•	How to obtain Risk Metrics VAR for a CALL option? Why is option Gamma not used to improve valuation accuracy?
+	•	What are the advantages of using the back simulation approach to estimate market risk? Explain how this approach would be implemented. ***
+	•	What are the limitations of using the back simulation approach to estimate market risk?
+	•	What is the primary disadvantage of the back simulation approach in measuring market risk? What effect does the inclusion of more observation days have as a remedy for this disadvantage?
+	•	How is Monte Carlo simulation useful in addressing the disadvantages of back simulation? What is the primary statistical assumption underlying its use? ***
+	•	What are the limitations of using the Monte Carlo simulation approach to estimate market risk?
+Operational Risk
+	•	Define operational risk. ***
+	•	When is a trading loss classified as a market risk and when is it classified as an operational risk?
+	•	What distinguishes operational risk from other financial risks?
+	•	Why operational risks increased during 2000's? ***
+	•	What is the crucial element of the operational risk management system for bank trading operations? Explain using Barings Bank or Societe Generale case. ***
+	•	Explain the logic behind Basel II capital requirements on Operational Risk for: ***
+	•	Basic Indicator Approach
+	•	Standardized Approach
+
+Topic 6_QUESTIONS and LEARNING OUTCOMES
+
+Capital Regulation (and deposit insurance)
+	•	What is the main problem bank regulation addresses? Clearly recognise the problems created by liquidity transformation. ***
+	•	Explain the marginal costs argument for bank regulation? ***
+	•	How does the introduction of a deposit insurance system lead to moral hazard?
+	•	Why bank capital is important for regulation? ***
+	•	Explain gearing ratio and risk asset ratio as a means of regulating bank capital.
+	•	Compare and contrast the concepts of regulatory capital and economic capital. ***
+	•	What does the concept of ‘level playing field’ mean in the Basel Accords?
+	•	Explain the rationale for using Tier 1 and Tier 2 capital in the Basel Accords. ***
+	•	What is regulatory arbitrage problem of Basel 1?
+	•	Explain the regulatory arbitrage example:
+	•	CAPITAL REQUIREMENTS AND BANK BEHAVIOUR_ THE IMPACT OF THE BASLE ACCORD, Appendix 1: Regulatory capital arbitrage: Examples — pp. 45-46
+	•	Explain the three Pillars of Basel II. ***
+	•	Explain the role of credit ratings in the Basel II capital adequacy accord. ***
+	•	Explain the logic behind the derivation of the worst-case default rate (WCDR) in Basel 2 capital requirements. ***
+	•	Why does the default correlation depend negatively on the probability of defaults?
+	•	Why Basel II capital requirements were criticised for procyclicality?
+	•	Regulators have introduced the Capital Conservation Buffer (CCB) and the Countercyclical Buffer (CB) in Basel III. How are they expected to mitigate the procyclicality problem?
+	•	Basel III introduces two liquidity ratios. Why were the two ratios proposed instead of one liquidity measure? ***
+The financial crisis of 2007-2008
+	•	Highlight the importance of banking regulation. Use events of 2007–09 in banking and the Northern Rock bank run case in particular as examples of regulation failure. Illustrate that aspects of the theory of bank runs were apparent in the behaviour of depositors. ***
+	•	Explain the role of Structured Investment Vehicles (SIVs) in the liquidity crisis during 2007–09.
+	•	Compare Risk sharing and Risk shifting. Why are mortgages essentially risk-shifting with regard to underlying housing prices?
+	•	Why risk-reducing benefits of diversification are limited in pools of mortgages used in securitisation? ***
+	•	Define subprime mortgages. ***
+	•	Why securitisation can disguise the real risk of subprime mortgages? ***
+	•	Why underwriting standards in the mortgage market were undermined before the financial crisis? ***
+	•	Why did investors misinterpret the ratings of securitized assets?
+
+Topic 7_QUESTIONS and LEARNING OUTCOMES
+
+	•	Define a securitisation transaction. ***
+	•	Explain the main incentives for a bank to use securitisation. ***
+	•	What roles do participants in a securitisation transaction play? ***
+	•	What is the difference between an agency mortgage non-agency mortgage?
+	•	Which types of mortgage loans can be securitised through US GSEs?
+	•	Explain pass-through securitisation. Contrast pass-through and pay-through securitisation. ***
+	•	What is structural credit enhancement? ***
+	•	Explain the difference between excess spread, cash collateral, overcollateralization, and third-party credit enhancement.
+	•	Describe prepayment speed factors.
+	•	What are the main costs and benefits of securitisation? ***
+	•	Comment on the credit quality and heterogeneity of different asset groups used for securitisation. How are these characteristics different in MBS, CLOs, and CDOs? ***
+	•	Briefly explain credit risk transfer in other securitisation types: collateralised mortgage obligation (CMO), and mortgage-backed bonds (MBB). ***
+	•	Describe cash flows of Planned Amortization Class and Support bond.
+
+Topic 8_QUESTIONS and LEARNING OUTCOMES
+
+	•	Identify the rationale for analysing bank performance. ***
+	•	Why different measures of profitability (accounting ratios: ROE, ROA, AU, PM) can provide alternative perspectives and ROE should be decomposed to solve this issue? ***
+	•	Consider market value measures of performance (M/B ratio). Compare and contrast these with the accounting measures.
+	•	What ratios on common-sized financial statements would indicate a small bank versus a large, multibank holding company? Cite at least three.
+	•	Explain how and why profitability ratios at small banks typically differ from those at the largest money center banks.
+	•	Depository institutions typically differentiate between interest and noninterest income and expense. What are the primary components of each? Define net interest income (NIM) and burden.
+	•	What are the primary sources of noninterest income for both a small community bank and a large bank with many subsidiaries and global operations?
+	•	What are the components of noninterest expense?
+	•	What does a bank’s efficiency ratio measure? Describe why the efficiency ratio is a meaningful measure of cost control. Describe why it may not accurately measure cost control. What are the three primary parts of the efficiency ratio? Are there any trade-offs among these three components? Explain.
+	•	Regulators use the CAMELS system to analyze bank risk. What does CAMELS stand for and what financial ratios might best capture each factor? ***
+	•	Using financial ratios, comment on the state of the banking system ten years after the end of the financial crisis. (McKinsey, Nov. 2018: Banks in the changing world of financial intermediation).
+	•	What are the limitations and practical issues with the implementation or interpretation of risk-adjusted measures? ***
+	•	Explain the role of Economic Capital and discuss the similarities and differences between Value-at-Risk and Earnings-at-Risk risk measures. ***
+	•	What determines the confidence level used by a AA-rated financial institution in its economic capital calculations?
+	•	In what respects are the models used to calculate economic capital for market risk, credit risk, and operational risk likely to be different from those used to calculate regulatory capital?
+	•	Explain the construction and the usage of risk-adjusted performance measures: ***
+	•	RAROC
+	•	EVA
+	•	Earnings-at-Risk (EaR)
+	•	RAROC can be used in two different ways. What are they? ***
+	•	Why is NOPAT (Net Operating Profit After Taxes) used instead of Net Income in EVA formula?
+	•	What are the limitations and practical issues with the implementation or interpretation of risk-adjusted measures (RAROC, EVA, EaR)?
+	•	Why should diversification effect be taken into account when calculating Economic Capital?
+	•	Compare and contrast alternative methods for calculating diversified Economic Capital:
+	•	the proportional apportionment method
+	•	the marginal economic capital method
+	•	the correlation method
+
+
