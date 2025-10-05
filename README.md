@@ -4,23 +4,41 @@
 
 Каждый раздел находится в отдельной папке. Внутри каждой папки — файл `README.md` с вопросами на русском и ответами на русском.
 
-## Разделы
+## Разделы (RU)
 
-- [L1](./L1/README.md)
-- [L2_3](./L2_3/README.md)
-- [L4](./L4/README.md)
-- [L5](./L5/README.md)
-- [L7_L6](./L7_L6/README.md)
-- [L8](./L8/README.md)
-- [L9](./L9/README.md)
-- [L10](./L10/README.md)
-- [L11](./L11/README.md)
-- [L12](./L12/README.md)
-- [L13](./L13/README.md)
-- [Topic5](./Topic5/README.md) — Value-at-Risk и операционный риск
-- [Topic6](./Topic6/README.md) — Регулирование капитала и страхование вкладов
-- [Topic7](./Topic7/README.md) — Секьюритизация
-- [Topic8](./Topic8/README.md) — Анализ эффективности банков
+- [L1](./ru/L1/README.md)
+- [L2_3](./ru/L2_3/README.md)
+- [L4](./ru/L4/README.md)
+- [L5](./ru/L5/README.md)
+- [L7_L6](./ru/L7_L6/README.md)
+- [L8](./ru/L8/README.md)
+- [L9](./ru/L9/README.md)
+- [L10](./ru/L10/README.md)
+- [L11](./ru/L11/README.md)
+- [L12](./ru/L12/README.md)
+- [L13](./ru/L13/README.md)
+- [Topic5](./ru/Topic5/README.md) — Value-at-Risk и операционный риск
+- [Topic6](./ru/Topic6/README.md) — Регулирование капитала и страхование вкладов
+- [Topic7](./ru/Topic7/README.md) — Секьюритизация
+- [Topic8](./ru/Topic8/README.md) — Анализ эффективности банков
+
+## Sections (EN)
+
+- [L1](./en/L1/README.md)
+- [L2_3](./en/L2_3/README.md)
+- [L4](./en/L4/README.md)
+- [L5](./en/L5/README.md)
+- [L7_L6](./en/L7_L6/README.md)
+- [L8](./en/L8/README.md)
+- [L9](./en/L9/README.md)
+- [L10](./en/L10/README.md)
+- [L11](./en/L11/README.md)
+- [L12](./en/L12/README.md)
+- [L13](./en/L13/README.md)
+- [Topic5](./en/Topic5/README.md)
+- [Topic6](./en/Topic6/README.md)
+- [Topic7](./en/Topic7/README.md)
+- [Topic8](./en/Topic8/README.md)
 
 ## Формат
 
